@@ -1,0 +1,365 @@
+{
+ "big_move_cutoff_abs_return": 0.01227606171328515,
+ "final_model": "HGB 1: company + stats",
+ "final_setting": "100 trees",
+ "auc_ci": [
+  {
+   "model": "Company average only",
+   "split": "test",
+   "rows": 4466,
+   "auc": 0.6155801591651985,
+   "ci_low": 0.5961826727456314,
+   "ci_high": 0.6332605369186834
+  },
+  {
+   "model": "Company average only",
+   "split": "inference",
+   "rows": 2397,
+   "auc": 0.6144007735995912,
+   "ci_low": 0.5917394033524696,
+   "ci_high": 0.632046892925189
+  },
+  {
+   "model": "HGB 1: company + stats",
+   "split": "test",
+   "rows": 4466,
+   "auc": 0.6360088345668239,
+   "ci_low": 0.6193295525627517,
+   "ci_high": 0.6526347829208096
+  },
+  {
+   "model": "HGB 1: company + stats",
+   "split": "inference",
+   "rows": 2397,
+   "auc": 0.6037080845055911,
+   "ci_low": 0.5835601415443772,
+   "ci_high": 0.6237917955867687
+  }
+ ],
+ "metrics": [
+  {
+   "target": "size",
+   "model": "Constant guess (no information)",
+   "split": "train",
+   "auc": 0.5,
+   "accuracy": 0.5,
+   "f1": 0.6667,
+   "positive_rate": 0.5
+  },
+  {
+   "target": "size",
+   "model": "Constant guess (no information)",
+   "split": "test",
+   "auc": 0.5,
+   "accuracy": 0.3233,
+   "f1": 0.4887,
+   "positive_rate": 0.3233
+  },
+  {
+   "target": "size",
+   "model": "Constant guess (no information)",
+   "split": "inference",
+   "auc": 0.5,
+   "accuracy": 0.4998,
+   "f1": 0.6665,
+   "positive_rate": 0.4998
+  },
+  {
+   "target": "size",
+   "model": "Company average only",
+   "split": "train",
+   "auc": 0.6004,
+   "accuracy": 0.5717,
+   "f1": 0.5611,
+   "positive_rate": 0.5
+  },
+  {
+   "target": "size",
+   "model": "Company average only",
+   "split": "test",
+   "auc": 0.6156,
+   "accuracy": 0.5898,
+   "f1": 0.4792,
+   "positive_rate": 0.3233
+  },
+  {
+   "target": "size",
+   "model": "Company average only",
+   "split": "inference",
+   "auc": 0.6144,
+   "accuracy": 0.5786,
+   "f1": 0.5706,
+   "positive_rate": 0.4998
+  },
+  {
+   "target": "direction",
+   "model": "Constant guess (no information)",
+   "split": "train",
+   "auc": 0.5,
+   "accuracy": 0.5305,
+   "f1": 0.6933,
+   "positive_rate": 0.5305
+  },
+  {
+   "target": "direction",
+   "model": "Constant guess (no information)",
+   "split": "test",
+   "auc": 0.5,
+   "accuracy": 0.5233,
+   "f1": 0.687,
+   "positive_rate": 0.5233
+  },
+  {
+   "target": "direction",
+   "model": "Constant guess (no information)",
+   "split": "inference",
+   "auc": 0.5,
+   "accuracy": 0.6154,
+   "f1": 0.7619,
+   "positive_rate": 0.6154
+  },
+  {
+   "target": "direction",
+   "model": "Company average only",
+   "split": "train",
+   "auc": 0.5438,
+   "accuracy": 0.5404,
+   "f1": 0.6497,
+   "positive_rate": 0.5305
+  },
+  {
+   "target": "direction",
+   "model": "Company average only",
+   "split": "test",
+   "auc": 0.5057,
+   "accuracy": 0.5152,
+   "f1": 0.6267,
+   "positive_rate": 0.5233
+  },
+  {
+   "target": "direction",
+   "model": "Company average only",
+   "split": "inference",
+   "auc": 0.5031,
+   "accuracy": 0.5603,
+   "f1": 0.6861,
+   "positive_rate": 0.6154
+  },
+  {
+   "target": "size",
+   "model": "LR: word tokens (HW2 style)",
+   "split": "train",
+   "auc": 0.7343,
+   "accuracy": 0.6692,
+   "f1": 0.6527,
+   "positive_rate": 0.5
+  },
+  {
+   "target": "size",
+   "model": "LR: word tokens (HW2 style)",
+   "split": "test",
+   "auc": 0.6181,
+   "accuracy": 0.6126,
+   "f1": 0.456,
+   "positive_rate": 0.3233
+  },
+  {
+   "target": "size",
+   "model": "LR: word tokens (HW2 style)",
+   "split": "inference",
+   "auc": 0.553,
+   "accuracy": 0.5365,
+   "f1": 0.4825,
+   "positive_rate": 0.4998
+  },
+  {
+   "target": "size",
+   "model": "LR: BPE tokens (HW3)",
+   "split": "train",
+   "auc": 0.7413,
+   "accuracy": 0.6755,
+   "f1": 0.6607,
+   "positive_rate": 0.5
+  },
+  {
+   "target": "size",
+   "model": "LR: BPE tokens (HW3)",
+   "split": "test",
+   "auc": 0.6058,
+   "accuracy": 0.6211,
+   "f1": 0.4485,
+   "positive_rate": 0.3233
+  },
+  {
+   "target": "size",
+   "model": "LR: BPE tokens (HW3)",
+   "split": "inference",
+   "auc": 0.5539,
+   "accuracy": 0.5353,
+   "f1": 0.4838,
+   "positive_rate": 0.4998
+  },
+  {
+   "target": "size",
+   "model": "HGB 1: company + stats",
+   "split": "train",
+   "auc": 0.6216,
+   "accuracy": 0.5865,
+   "f1": 0.5746,
+   "positive_rate": 0.5
+  },
+  {
+   "target": "size",
+   "model": "HGB 1: company + stats",
+   "split": "test",
+   "auc": 0.636,
+   "accuracy": 0.601,
+   "f1": 0.4911,
+   "positive_rate": 0.3233
+  },
+  {
+   "target": "size",
+   "model": "HGB 1: company + stats",
+   "split": "inference",
+   "auc": 0.6037,
+   "accuracy": 0.5699,
+   "f1": 0.5569,
+   "positive_rate": 0.4998
+  },
+  {
+   "target": "size",
+   "model": "HGB 2: + topics (HW2)",
+   "split": "train",
+   "auc": 0.6293,
+   "accuracy": 0.5922,
+   "f1": 0.5819,
+   "positive_rate": 0.5
+  },
+  {
+   "target": "size",
+   "model": "HGB 2: + topics (HW2)",
+   "split": "test",
+   "auc": 0.6367,
+   "accuracy": 0.5987,
+   "f1": 0.4986,
+   "positive_rate": 0.3233
+  },
+  {
+   "target": "size",
+   "model": "HGB 2: + topics (HW2)",
+   "split": "inference",
+   "auc": 0.6015,
+   "accuracy": 0.5699,
+   "f1": 0.5573,
+   "positive_rate": 0.4998
+  },
+  {
+   "target": "size",
+   "model": "HGB 3: + lexicon (HW1)",
+   "split": "train",
+   "auc": 0.6301,
+   "accuracy": 0.5916,
+   "f1": 0.5812,
+   "positive_rate": 0.5
+  },
+  {
+   "target": "size",
+   "model": "HGB 3: + lexicon (HW1)",
+   "split": "test",
+   "auc": 0.6384,
+   "accuracy": 0.5999,
+   "f1": 0.4999,
+   "positive_rate": 0.3233
+  },
+  {
+   "target": "size",
+   "model": "HGB 3: + lexicon (HW1)",
+   "split": "inference",
+   "auc": 0.6013,
+   "accuracy": 0.5674,
+   "f1": 0.5547,
+   "positive_rate": 0.4998
+  },
+  {
+   "target": "size",
+   "model": "HGB 4: + BPE text score (HW3)",
+   "split": "train",
+   "auc": 0.6637,
+   "accuracy": 0.6176,
+   "f1": 0.6004,
+   "positive_rate": 0.5
+  },
+  {
+   "target": "size",
+   "model": "HGB 4: + BPE text score (HW3)",
+   "split": "test",
+   "auc": 0.6265,
+   "accuracy": 0.6211,
+   "f1": 0.4549,
+   "positive_rate": 0.3233
+  },
+  {
+   "target": "size",
+   "model": "HGB 4: + BPE text score (HW3)",
+   "split": "inference",
+   "auc": 0.587,
+   "accuracy": 0.5645,
+   "f1": 0.5211,
+   "positive_rate": 0.4998
+  },
+  {
+   "target": "direction",
+   "model": "LR: BPE tokens (HW3)",
+   "split": "train",
+   "auc": 0.6691,
+   "accuracy": 0.5968,
+   "f1": 0.7,
+   "positive_rate": 0.5305
+  },
+  {
+   "target": "direction",
+   "model": "LR: BPE tokens (HW3)",
+   "split": "test",
+   "auc": 0.5009,
+   "accuracy": 0.511,
+   "f1": 0.6396,
+   "positive_rate": 0.5233
+  },
+  {
+   "target": "direction",
+   "model": "LR: BPE tokens (HW3)",
+   "split": "inference",
+   "auc": 0.4844,
+   "accuracy": 0.5703,
+   "f1": 0.7071,
+   "positive_rate": 0.6154
+  },
+  {
+   "target": "direction",
+   "model": "HGB: stats + topics + lexicon",
+   "split": "train",
+   "auc": 0.5729,
+   "accuracy": 0.5473,
+   "f1": 0.6877,
+   "positive_rate": 0.5305
+  },
+  {
+   "target": "direction",
+   "model": "HGB: stats + topics + lexicon",
+   "split": "test",
+   "auc": 0.5051,
+   "accuracy": 0.5143,
+   "f1": 0.6656,
+   "positive_rate": 0.5233
+  },
+  {
+   "target": "direction",
+   "model": "HGB: stats + topics + lexicon",
+   "split": "inference",
+   "auc": 0.5035,
+   "accuracy": 0.6037,
+   "f1": 0.7441,
+   "positive_rate": 0.6154
+  }
+ ]
+}
